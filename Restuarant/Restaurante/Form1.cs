@@ -1,3 +1,4 @@
+using Restaurante.Presentacion.Administracion.Categorias;
 using Restaurante.Presentacion.Administracion.Productos;
 using System.Runtime.CompilerServices;
 
@@ -15,6 +16,14 @@ namespace Restaurante
             var frmProductos = new FrmListaProductos();
             frmProductos.Show();
             this.Hide();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            var frmCategoria = new frmCategorias();
+            frmCategoria.Show();
+            this.Hide();
+            
         }
     }
 }

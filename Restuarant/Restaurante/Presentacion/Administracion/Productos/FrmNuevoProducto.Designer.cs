@@ -132,6 +132,7 @@
             cmbCategoria.Name = "cmbCategoria";
             cmbCategoria.Size = new Size(188, 33);
             cmbCategoria.TabIndex = 12;
+            cmbCategoria.KeyPress += cmbCategoria_KeyPress;
             // 
             // label5
             // 

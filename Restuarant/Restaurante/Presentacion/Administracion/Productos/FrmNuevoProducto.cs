@@ -56,5 +56,10 @@ namespace Restaurante.Presentacion.Administracion.Productos
 
 
         }
+
+        private void cmbCategoria_KeyPress(object sender, KeyPressEventArgs e)
+        {
+            e.Handled = false;
+        }
     }
 }

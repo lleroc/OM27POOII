@@ -14,6 +14,7 @@ namespace Restaurante.Datos
         {
             optionsBuilder.UseSqlServer("server=.;uid=sa;pwd=123;database=restaurnte;" +
                 "Trusted_Connection=true;TrustServerCertificate=true");
+            //optionsBuilder.UseMySQL("server=localhost;uid=root;pwd=;database=restaurnte;");
         }
     }
 }
