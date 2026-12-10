@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jardineria")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a1e763ae4e6e9fb7b8ba971b443fcfd021012609")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+24e294695c3f1027f98c137d6a44ee452ccc6c9a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jardineria")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jardineria")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

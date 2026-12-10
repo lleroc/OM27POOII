@@ -3,32 +3,16 @@
   "WorkspaceRootPath": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{84019AAB-15B2-FDE2-29C0-E2C4A6D28935}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\jardineria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{84019AAB-15B2-FDE2-29C0-E2C4A6D28935}|Jardineria.csproj|solutionrelative:jardineria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\negocios\\gamproductosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:negocios\\gamproductosservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{84019AAB-15B2-FDE2-29C0-E2C4A6D28935}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\datos\\jarineriadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84019AAB-15B2-FDE2-29C0-E2C4A6D28935}|Jardineria.csproj|solutionrelative:datos\\jarineriadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\datos\\entidades\\gama_producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:datos\\entidades\\gama_producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\datos\\entidades\\oficina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:datos\\entidades\\oficina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\datos\\entidades\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:datos\\entidades\\empleado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\datos\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7D850327-31C6-4CFB-B9D9-F75F69FA8F34}|Jardineria.csproj|solutionrelative:datos\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{84019AAB-15B2-FDE2-29C0-E2C4A6D28935}|Jardineria.csproj|d:\\uniandes\\oct26mar27\\jardineria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{84019AAB-15B2-FDE2-29C0-E2C4A6D28935}|Jardineria.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -47,92 +31,40 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Form1.cs",
-              "RelativeDocumentMoniker": "Form1.cs",
-              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Form1.cs",
-              "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAzwEsAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:52:25.81Z",
+              "Title": "Jardineria",
+              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Jardineria.csproj",
+              "RelativeDocumentMoniker": "Jardineria.csproj",
+              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Jardineria.csproj",
+              "RelativeToolTip": "Jardineria.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-09T23:48:57.404Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "gamProductosService.cs",
-              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Negocios\\gamProductosService.cs",
-              "RelativeDocumentMoniker": "Negocios\\gamProductosService.cs",
-              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Negocios\\gamProductosService.cs",
-              "RelativeToolTip": "Negocios\\gamProductosService.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAkwCEAAAAIAAAAAAAAAA==",
+              "Title": "jarineriaDbContext.cs",
+              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\jarineriaDbContext.cs",
+              "RelativeDocumentMoniker": "Datos\\jarineriaDbContext.cs",
+              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\jarineriaDbContext.cs",
+              "RelativeToolTip": "Datos\\jarineriaDbContext.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAADwvykAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:23:39.633Z",
+              "WhenOpened": "2026-12-09T23:47:58.951Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:17:16.455Z",
+              "WhenOpened": "2026-12-08T00:40:20.474Z",
               "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "gama_producto.cs",
-              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\gama_producto.cs",
-              "RelativeDocumentMoniker": "Datos\\Entidades\\gama_producto.cs",
-              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\gama_producto.cs",
-              "RelativeToolTip": "Datos\\Entidades\\gama_producto.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAkwBkAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:25:32.805Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "oficina.cs",
-              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\oficina.cs",
-              "RelativeDocumentMoniker": "Datos\\Entidades\\oficina.cs",
-              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\oficina.cs",
-              "RelativeToolTip": "Datos\\Entidades\\oficina.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:17:39.7Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "empleado.cs",
-              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\empleado.cs",
-              "RelativeDocumentMoniker": "Datos\\Entidades\\empleado.cs",
-              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\empleado.cs",
-              "RelativeToolTip": "Datos\\Entidades\\empleado.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:17:34.882Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "producto.cs",
-              "DocumentMoniker": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\producto.cs",
-              "RelativeDocumentMoniker": "Datos\\Entidades\\producto.cs",
-              "ToolTip": "D:\\UNIANDES\\Oct26Mar27\\Jardineria\\Datos\\Entidades\\producto.cs",
-              "RelativeToolTip": "Datos\\Entidades\\producto.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-03T00:17:29.74Z",
-              "EditorCaption": ""
             }
           ]
         }
